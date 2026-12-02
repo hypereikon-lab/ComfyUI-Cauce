@@ -30,4 +30,4 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
-include = ["cauce*", "cauce_nodes*"]
+include = ["cauce*", "cauce_nodes*", "lab_maintenance*"]

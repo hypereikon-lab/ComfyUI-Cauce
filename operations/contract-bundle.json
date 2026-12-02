@@ -659,6 +659,16 @@
       "category": "CAUCE/H3 Model"
     },
     {
+      "class_type": "CauceInsideOutputInventory",
+      "display_name": "Inventory Inside Valdivia Outputs",
+      "category": "CAUCE/Persistence"
+    },
+    {
+      "class_type": "CauceInsideOutputPurge",
+      "display_name": "Retire Approved Inside Valdivia Outputs",
+      "category": "CAUCE/Persistence"
+    },
+    {
       "class_type": "CauceLoadAVLatent",
       "display_name": "CAUCE · Load H3 AV Latent",
       "category": "CAUCE/Persistence"
@@ -684,5 +694,5 @@
       "category": "CAUCE/Persistence"
     }
   ],
-  "bundle_hash": "82e5d4291b334f05c230064dd19b3813b51d9167a452f839c153deb53418a67d"
+  "bundle_hash": "0bfff0997cc1fd44374ae7c8947c41e91ccd99cee9be024daa0210a9d12b5ae6"
 }
